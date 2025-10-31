@@ -1,0 +1,326 @@
+*{
+	margin: 0;
+	line-height: 1.5;
+	font-family: 'Trebuchet MS';
+	box-sizing: border-box;
+	text-align: center;
+	background-color: greenyellow;
+
+}
+section {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-direction: row;
+	flex-wrap: wrap;
+}
+
+.logot{
+	margin-bottom: 2px;
+	background-color: greenyellow;
+	flex-wrap: wrap;
+}
+.logo img{
+	margin-top: 6px;
+	margin-left:6px;
+	width: 100px;
+	height: 100px;
+	border-radius: 80px;
+}
+.logo{
+    width: 1px;
+}
+a{
+    text-decoration: none;
+    border: 1px solid rgb(17, 15, 15);
+    color: lightyellow;
+    padding: 4px;
+    font-size: bold;
+    margin-right: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: darkgreen;
+    font-weight: bold;
+    border-radius: 20px;
+}
+.btn{
+    text-align: centre;
+    width: 30%;
+    background: greenyellow;
+}
+.banner img{ 
+	width: 100%;
+	height:350px;
+	background-color: ivory;
+}
+.banner{
+	width:98%;
+	margin: 0 auto;
+	height: 350px;
+	background-color: ivory;
+	margin-bottom: 30px;
+}
+.banner img{
+	border-radius: 2px;
+}
+.text{
+	margin-left: 180px;
+
+}
+.text h1{
+	background-color: greenyellow;
+	font-size: xx-large;
+	font-weight: bold;
+}
+.text h3{
+	background-color: greenyellow;
+}
+.text h6{
+	background-color: greenyellow;
+}
+.mission h2{
+	text-align: center;
+	color: darkgreen;
+	font-weight: bold;
+	background-color: lightyellow;
+}
+.mission p{
+	text-align: center;
+	font-size: 20px;
+	background-color: lightyellow;
+	margin-bottom: 20px;
+
+}
+.missio{
+background-color: lightyellow;
+width: 98%;
+margin: 0 auto;
+border-radius: 15px;
+}
+.mission{
+	width: 95%;
+	margin: 0 auto;
+	margin-bottom: 10px;
+}
+
+.type li,ul,h2,p{
+	text-align: left;
+	background-color: lightyellow;
+
+}
+.type{
+	display: flex;
+	width: 95%;
+	margin: 0 auto;	
+	background-color: greenyellow;
+}
+
+.countries,.transport,.crops{
+	margin-top: 50px;
+	width: 400px;
+	height: 300px;
+	border: 1px solid black;
+	text-align: left;
+	padding: 25px;
+	border-radius: 15px;
+	background-color: lightyellow;
+}
+.mission button{
+	background-color: darkgreen;
+	
+}
+
+.Reviews{
+	width: 90%;
+	margin: 0px auto;
+	margin-bottom: 40px;
+}
+
+.profile-card{
+	width:20%;
+	margin-left: 20px;
+	margin-top: 25px;
+	width: 400px;
+	height: 410px;
+	border: 1px solid black;
+	text-align: center;
+	padding: 25px;
+	border-radius: 15px;
+	background-color: lightyellow;
+	flex-wrap: wrap;
+}
+
+.profile-card img{
+	width:150px; 
+	height: 150px;
+	border-radius: 100px;
+}
+.revu{
+	margin-top: 20px;
+	margin-left: 20px;
+}
+.end {
+	background: black;
+	width: 100%;
+}
+footer h4, footer p{
+	text-align: center;
+	background: black;
+	color: white;
+	padding: 25px 0;
+}
+.Reviews button{
+	margin-top: 10px;
+	background: darkgreen;
+	color: white;
+	border-radius: 10px;
+	width: 60px;
+
+}
+.like {
+	background-color: lightyellow;
+}
+.baton{
+	background-color: lightyellow;
+}
+.Reviews h2{
+	text-align: center;
+}
+
+        /* For tablets and smaller screens */
+        @media (max-width: 1024px) {
+            .logot {
+                flex-direction: column;
+                text-align: center;
+				margin-right: auto;
+            }
+            
+            .text {
+                margin-left: 0;
+                margin-top: 15px;
+                margin-bottom: 15px;
+            }
+			.logo img{
+				margin-right: 100px;
+			}
+            
+            .btn {
+                width: 95%;
+                display: flex;
+                justify-content: center;
+				gap: 5px;
+				padding:0%;
+            }
+            
+            .type {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .countries, .transport, .crops {
+                width: 45%;
+                margin: 15px;
+            }
+            
+            .Reviews {
+                justify-content: center;
+            }
+            
+            .profile-card {
+                width: 45%;
+                margin: 15px;
+            }
+        }
+        
+        /* For mobile devices */
+        @media (max-width: 768px) {
+            .logo img {
+                width: 80px;
+                height: 80px;
+            }
+            
+            .text h1 {
+                font-size: x-large;
+            }
+            
+            .text h3 {
+                font-size: medium;
+            }
+            
+            .banner {
+                height: 250px;
+            }
+            
+            .banner img {
+                height: 250px;
+            }
+            
+            .countries, .transport, .crops {
+                width: 100%;
+                height: auto;
+                margin: 10px 0;
+            }
+            
+            .type {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .Reviews {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .profile-card {
+                width: 100%;
+                margin: 15px 0;
+            }
+            
+            .btn a {
+                display: block;
+                margin: 5px 0;
+                width: 100%;
+                text-align: center;
+            }
+        }
+        
+        /* For small mobile devices */
+        @media (max-width: 480px) {
+            .logo img {
+                width: 60px;
+                height: 60px;
+            }
+            
+            .text h1 {
+                font-size: large;
+            }
+            
+            .text h3, .text h6 {
+                font-size: small;
+            }
+            
+            .banner {
+                height: 200px;
+            }
+            
+            .banner img {
+                height: 200px;
+            }
+            
+            .mission p {
+                font-size: 16px;
+            }
+            
+            .profile-card {
+                padding: 15px;
+                height: auto;
+            }
+            
+            .profile-card img {
+                width: 120px;
+                height: 120px;
+            }
+            
+            .revu h1 {
+                font-size: x-large;
+            }
+        }
